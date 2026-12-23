@@ -32,7 +32,7 @@
 
 * 📍 Based in **India**
 
-*
+
 
 ## 🛠️ Tech Toolbox
 
