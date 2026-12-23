@@ -58,15 +58,9 @@
 
 ## 📌 Featured Projects
 
-### 📊 Data Analysis Project
-
-> Exploratory Data Analysis using Python, Pandas, NumPy and Seaborn.
-
-### 🤖 Machine Learning Project
-
-> Machine learning model development, preprocessing, training and evaluation.
-
-### 🧹 Data Cleaning Project
-
-> End-to-end data cleaning using Pandas, including missing values, duplicates, outliers and data validation.
-
+- [Fraud Detection](https://github.com/kalgapurevaishnavi-creator/fraud-detection-ml-project): ML fraud detection with a FastAPI backend and Docker.
+- [ML Model Performance Degradation](https://github.com/kalgapurevaishnavi-creator/ML-Model-Performance-Degradation-Prediction): Model monitoring with FastAPI and React.
+- [Data Center Cooling ANN](https://github.com/kalgapurevaishnavi-creator/Data-Center-Cooling-ANN): Temperature forecasting with ANN, FastAPI, PostgreSQL and React.
+- [WasteWise AI](https://github.com/kalgapurevaishnavi-creator/Wastewise-ai): Demand forecasting and expiry risk models with scikit-learn.
+- [Assembly Kit Checker](https://github.com/kalgapurevaishnavi-creator/Assembly-Kit-Checker): Defect detection with autoencoders on MVTec LOCO AD.
+- [Solar Cell Maintenance Triage](https://github.com/kalgapurevaishnavi-creator/Solar-Cell-Maintenance-Triage): CNN classification of solar cell defects.
